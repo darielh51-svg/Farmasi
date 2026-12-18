@@ -10,15 +10,14 @@
    "codigo",
    "nombre",
    "concentracion",
-   "forma",
    "presentacion",
    "laboratorio",
    "categoria",
    "contenido",
    "como_usar",
    "beneficios",
+   "precio_venta",
    "vence",
-   "ubicacion",
    "receta",
    "controlado",
    "notas"
@@ -34,6 +33,28 @@
   "diasAviso": 90
  },
  "productos": [
+  {
+   "id": 1,
+   "codigo": "",
+   "nombre": "Absolute Super Elixir",
+   "generico": "",
+   "concentracion": "",
+   "forma": "",
+   "presentacion": "",
+   "laboratorio": "",
+   "categoria": "Aseo personal",
+   "cantidad": "25ML",
+   "contenido": "Aceite de Camelia: Un ácido graso rico en Escualeno y Vitamina E, conocido por penetrar profundamente las capas de la piel. Protege la piel de deshidratación y le repara gracias a sus nutrientes. Aceite de Borraja orgánico: Contiene ácido gamma-linolénico (GLA), un ácido graso esencial, conocido por sus propiedades calmantes y suavizantes. Aceite de Semilla de Baobab: Ayuda a mantener la humedad de la piel y preservar su equilibrio lipídico, al mismo tiempo fortalece el cabello y da una apariencia atractiva y luminosa. También contiene Aceite de Aguacate, Aceite de Semilla de Mango y Aceite de Almendras dulces, conocidas por sus propiedades rejuvenecedoras. Prunus Amygdalus Dulcis/Sweet Almond Oil, Helianthus Annuus Seed/Sunflower Oil, Glycine Soja/Soybean Oil, Camellia Oleifera Seed/Camellia Oil, Borago Officinalis Seed/Borage Oil, Macadamia Integrifolia Seed/Macadamia Oil, Citrus Limon Peel/Lemon Oil, Calendula Officinalis Flower Extract, Adansonia Digitata Seed/Baobab Oil, Simmondsia Chinensis/Jojoba Seed Oil, Mangifera Indica/Mango Seed Butter, Olea Europaea/Olive Fruit Oil, Persea Gratissima/Avocado Oil, Theobroma Cacao/Cocoa Seed Butter, Tocopherol, Daucus Carota Sativa/Carrot Root Extract, Beta- Carotene.",
+   "como_usar": "ntes de aplicar el aceite frótalo en tus manos. En el rostro, aplica directamente o mezcla algunas gotas en la palma de la mano con tu crema de rostro preferida. En el cuerpo, aplica con movimientos circulares especialmente en las áreas de resequedad. En manos y cutículas masajea algunas gotas para humectar la piel. En el cabello aplica 1 o 2 gotas de medios a puntas cuantas veces necesites. Para obtener un tratamiento intensivo, aplica unas dos veces por semana en todo tu cabello de raíz a las puntas. Déjalo reposar 30 minutos antes de lavar con shampoo.",
+   "beneficios": "Un aceite ligero y nutritivo formulado con extractos 100% naturales, que hidrata, protege y restaura tanto la piel como el cabello. Su textura sedosa se absorbe rápidamente sin dejar sensación grasa, aportando un acabado luminoso y saludable. \"Piel con brillo radiante y saludable. Refuerza la barrera hidrolipídica con hidratación de larga duración. Embellece el cabello de la raíz a las puntas, lo suaviza y elimina el frizz. Perfecto para quienes buscan un producto versátil que nutra de pies a cabeza. Ideal para pieles que necesitan hidratación profunda, cabellos con frizz o resequedad y para quienes desean un acabado luminoso, fresco y natural.",
+   "precio_venta": 55,
+   "stock": 0,
+   "stock_min": 0,
+   "vence": null,
+   "receta": 0,
+   "controlado": 0,
+   "notas": ""
+  },
   {
    "id": 2,
    "codigo": "",
@@ -54,8 +75,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 3,
@@ -77,8 +97,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 4,
@@ -100,8 +119,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 5,
@@ -123,8 +141,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 6,
@@ -146,8 +163,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 7,
@@ -169,8 +185,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 8,
@@ -192,8 +207,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 9,
@@ -215,8 +229,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 10,
@@ -238,8 +251,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 11,
@@ -261,8 +273,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 12,
@@ -284,8 +295,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 13,
@@ -307,8 +317,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 14,
@@ -330,8 +339,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 15,
@@ -353,8 +361,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 16,
@@ -376,8 +383,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 17,
@@ -399,8 +405,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 18,
@@ -422,8 +427,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 19,
@@ -445,8 +449,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 20,
@@ -468,8 +471,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 21,
@@ -491,8 +493,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 22,
@@ -514,8 +515,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 23,
@@ -537,8 +537,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 24,
@@ -560,8 +559,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 25,
@@ -583,8 +581,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 26,
@@ -606,8 +603,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 27,
@@ -629,8 +625,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 28,
@@ -652,8 +647,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 29,
@@ -675,8 +669,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 30,
@@ -698,8 +691,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 31,
@@ -721,8 +713,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 32,
@@ -744,8 +735,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 33,
@@ -767,8 +757,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 34,
@@ -790,8 +779,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 35,
@@ -813,8 +801,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 36,
@@ -836,8 +823,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 37,
@@ -859,8 +845,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 38,
@@ -882,8 +867,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 39,
@@ -905,8 +889,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 40,
@@ -928,8 +911,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 41,
@@ -951,8 +933,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 42,
@@ -974,8 +955,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 43,
@@ -997,8 +977,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 44,
@@ -1020,8 +999,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 45,
@@ -1043,8 +1021,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 46,
@@ -1066,8 +1043,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 47,
@@ -1089,8 +1065,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 48,
@@ -1112,8 +1087,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 49,
@@ -1135,8 +1109,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 50,
@@ -1158,8 +1131,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 51,
@@ -1181,8 +1153,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 52,
@@ -1204,8 +1175,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 53,
@@ -1227,8 +1197,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 54,
@@ -1250,8 +1219,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 55,
@@ -1273,8 +1241,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 56,
@@ -1296,8 +1263,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 57,
@@ -1319,8 +1285,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 58,
@@ -1342,8 +1307,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 59,
@@ -1365,8 +1329,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 60,
@@ -1388,8 +1351,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 61,
@@ -1411,8 +1373,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 62,
@@ -1434,8 +1395,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 63,
@@ -1457,8 +1417,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 64,
@@ -1480,8 +1439,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 65,
@@ -1503,8 +1461,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 66,
@@ -1526,8 +1483,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 67,
@@ -1549,8 +1505,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 68,
@@ -1572,8 +1527,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 69,
@@ -1595,8 +1549,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 70,
@@ -1618,8 +1571,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 71,
@@ -1641,8 +1593,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 72,
@@ -1664,8 +1615,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 73,
@@ -1687,8 +1637,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 74,
@@ -1710,8 +1659,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 75,
@@ -1733,8 +1681,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 76,
@@ -1756,8 +1703,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 77,
@@ -1779,8 +1725,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 78,
@@ -1802,8 +1747,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 79,
@@ -1825,8 +1769,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 80,
@@ -1848,8 +1791,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 81,
@@ -1871,8 +1813,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 82,
@@ -1894,8 +1835,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 83,
@@ -1917,8 +1857,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 84,
@@ -1940,8 +1879,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 85,
@@ -1963,8 +1901,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 86,
@@ -1986,8 +1923,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 87,
@@ -2009,8 +1945,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 88,
@@ -2032,8 +1967,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 89,
@@ -2055,8 +1989,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 90,
@@ -2078,8 +2011,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 91,
@@ -2101,8 +2033,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 92,
@@ -2124,8 +2055,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 93,
@@ -2147,8 +2077,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 94,
@@ -2170,8 +2099,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 95,
@@ -2193,8 +2121,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 96,
@@ -2216,8 +2143,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 97,
@@ -2239,8 +2165,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 98,
@@ -2262,8 +2187,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 99,
@@ -2285,8 +2209,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 100,
@@ -2308,8 +2231,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   },
   {
    "id": 101,
@@ -2331,8 +2253,7 @@
    "vence": null,
    "receta": 0,
    "controlado": 0,
-   "notas": "",
-   "ubicacion": ""
+   "notas": ""
   }
  ]
 }
